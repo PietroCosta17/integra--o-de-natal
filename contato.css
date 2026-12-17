@@ -1,4 +1,6 @@
 
+/* CONFIGURAÇÕES GERAIS */
+
 * {
     box-sizing: border-box;
     font-family: Arial, sans-serif;
@@ -7,11 +9,14 @@
 }
 
 body {
-    background-color: #f1f5f9;
+    text-align: center;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background: linear-gradient(400deg, #468b53, #7be798);
+    background-attachment: fixed;
 }
+
 
 /* CABEÇALHO */
 
@@ -25,6 +30,9 @@ body {
     padding: 0 35px;
 }
 
+
+/* LOGO */
+
 .logo {
     display: flex;
     align-items: center;
@@ -34,7 +42,8 @@ body {
     font-size: 28px;
     font-weight: bold;
 }
-.logo span{
+
+.logo span {
     font-family: "Lobster Two", sans-serif;
 }
 
@@ -42,6 +51,9 @@ body {
     width: 45px;
     height: 45px;
 }
+
+
+/* LINKS */
 
 .links {
     display: flex;
@@ -63,6 +75,7 @@ body {
     color: #ffd966;
 }
 
+
 /* FORMULÁRIO */
 
 .cartao-formulario {
@@ -78,6 +91,8 @@ body {
 .cartao-formulario h2 {
     margin-bottom: 10px;
     color: #b5122b;
+    font-family: "Lobster Two", sans-serif;
+    font-size: 30px;
 }
 
 .instrucao {
@@ -110,6 +125,9 @@ input[readonly] {
     cursor: not-allowed;
 }
 
+
+/* LINHAS DO FORMULÁRIO */
+
 .linha-busca {
     display: flex;
     gap: 8px;
@@ -125,9 +143,12 @@ input[readonly] {
     flex: 1;
 }
 
+
+/* BOTÕES */
+
 #botao-buscar {
     padding: 7px 16px;
-    background-color: #2563eb;
+    background-color: #b5122b;
     color: #fff;
     border: none;
     border-radius: 6px;
@@ -146,6 +167,9 @@ input[readonly] {
     cursor: pointer;
 }
 
+
+/* MENSAGENS */
+
 .mensagem.erro {
     color: #dc2626;
     font-weight: bold;
@@ -158,6 +182,7 @@ input[readonly] {
     font-size: 0.8rem;
     margin-bottom: 8px;
 }
+
 
 /* FOOTER */
 
@@ -173,13 +198,41 @@ footer {
     margin-top: auto;
 }
 
-/* RESPONSIVIDADE */
+
+/* RESPONSIVIDADE PARA TABLETS */
+
+@media (max-width: 900px) {
+
+    .cab {
+        padding: 15px 20px;
+    }
+
+    .links {
+        gap: 15px;
+    }
+
+    .links a {
+        font-size: 17px;
+    }
+
+    .cartao-formulario {
+        max-width: 500px;
+    }
+}
+
+
+/* RESPONSIVIDADE PARA CELULARES */
 
 @media (max-width: 600px) {
+
     .cab {
         flex-direction: column;
         gap: 15px;
         padding: 15px;
+    }
+
+    .logo {
+        font-size: 25px;
     }
 
     .links {
@@ -189,11 +242,37 @@ footer {
     }
 
     .links a {
-        font-size: 13px;
+        font-size: 15px;
+    }
+
+    .cartao-formulario {
+        width: 95%;
+        padding: 18px;
+        margin: 25px auto;
+    }
+
+    .cartao-formulario h2 {
+        font-size: 26px;
     }
 
     .linha-dupla {
         flex-direction: column;
         gap: 0;
+    }
+
+    .linha-busca {
+        gap: 5px;
+    }
+
+    #botao-buscar {
+        padding: 7px 12px;
+    }
+
+    footer {
+        padding: 12px;
+    }
+
+    footer p {
+        font-size: 13px;
     }
 }
