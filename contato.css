@@ -4,13 +4,18 @@
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
+    
 }
 
+
+
 body {
-    background-color: #f1f5f9;
+    text-align: center;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background: linear-gradient(400deg, #468b53, #7be798);
+    background-attachment: fixed;
 }
 
 /* CABEÇALHO */
@@ -72,6 +77,8 @@ body {
 .cartao-formulario h2 {
     margin-bottom: 10px;
     color: #b5122b;
+    font-family: "Lobster Two", sans-serif;
+    font-size: 30px;
 }
 
 .instrucao {
@@ -121,7 +128,7 @@ input[readonly] {
 
 #botao-buscar {
     padding: 7px 16px;
-    background-color: #2563eb;
+    background-color: #b5122b;
     color: #fff;
     border: none;
     border-radius: 6px;
