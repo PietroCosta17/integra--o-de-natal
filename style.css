@@ -1,51 +1,69 @@
-*{
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
 }
 
+/* FUNDO */
 
+body {
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(400deg, #468b53, #7be798);
+    background-attachment: fixed;
+}
 
+/* CABEÇALHO */
 
 .cab {
     display: flex;
     background-color: #b5122b;
     width: 100%;
-    height: 10vh;
-    flex-direction: row;
+    min-height: 10vh;
     align-items: center;
     justify-content: space-between;
     padding: 0 35px;
-    box-sizing: border-box;
 }
 
-/* Logo */
+/* LOGO */
+
 .logo {
     display: flex;
     align-items: center;
     gap: 10px;
     text-decoration: none;
+    font-family: "Lobster Two", sans-serif;
     color: white;
     font-size: 28px;
     font-weight: bold;
 }
 
+.logo span{
+    font-family: "Lobster Two", sans-serif;
+}
 .logo img {
     width: 45px;
     height: 45px;
 }
 
-/* Links */
+/* LINKS */
+
 .links {
     display: flex;
     align-items: center;
+    font-family: "Lobster Two", sans-serif;
     gap: 30px;
 }
 
 .links a {
     color: white;
     text-decoration: none;
-    font-size: 16px;
+    font-family: "Lobster Two", sans-serif;
+    font-size: 20px;
     transition: 0.3s;
 }
 
@@ -53,7 +71,124 @@
     color: #ffd966;
 }
 
+/* CONTEÚDO */
 
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 35px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(42, 105, 33, 0.4);
+}
+
+h1 {
+    font-family: "Lobster Two", sans-serif;
+    font-weight: 500;
+    font-size: 80px;
+    color: #b5122b;
+    margin-bottom: 15px;
+}
+
+.container p {
+    font-size: 20px;
+}
+
+.texto {
+    padding: 20px;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/* BOTÕES */
+
+.botao {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.botao a {
+    background-color: #e53434;
+    color: white;
+    padding: 10px 60px;
+    border-radius: 5px;
+    font-size: 20px;
+    text-decoration: none;
+    font-family: "Lobster Two", sans-serif;
+    box-shadow: 0 0 10px rgba(105, 33, 33, 0.4);
+    transition: 0.3s;
+}
+
+.botao a:hover {
+    background-color: #b5122b;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    background-color: #b5122b;
+    width: 100%;
+    min-height: 10vh;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    color: white;
+}
+
+footer p {
+    font-size: 16px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .cab {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .texto {
+        padding: 10px;
+    }
+
+    .botao {
+        flex-wrap: wrap;
+    }
+
+    .botao a {
+        padding: 10px 35px;
+    }
+}
 
 .gallery {
     display: flex;
@@ -67,6 +202,7 @@
     background-color: #b5122b;
     height: 90vh;
     border-radius: 2vh;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .5)
 }
 
 .gallery-item {
@@ -102,19 +238,3 @@
     gap: 5vh;
     width: 100%;
 }
-
-
-footer{
-    display: flex;
-    background-color: #b5122b;
-    width: 100%;
-    height: 10vh;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    padding: 0 35px;
-    box-sizing: border-box;
-    color: white;
-}
-
-
