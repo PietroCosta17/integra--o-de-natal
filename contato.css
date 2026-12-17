@@ -34,6 +34,9 @@ body {
     font-size: 28px;
     font-weight: bold;
 }
+.logo span{
+    font-family: "Lobster Two", sans-serif;
+}
 
 .logo img {
     width: 45px;
@@ -43,13 +46,16 @@ body {
 .links {
     display: flex;
     align-items: center;
+    font-family: "Lobster Two", sans-serif;
+    font-size: 20px;
     gap: 30px;
 }
 
 .links a {
     color: white;
     text-decoration: none;
-    font-size: 16px;
+    font-family: "Lobster Two", sans-serif;
+    font-size: 20px;
     transition: 0.3s;
 }
 

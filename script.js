@@ -96,7 +96,7 @@ botaoConcluir.addEventListener("click", () => {
         return;
     }
 
-    exibirMensagem("Cadastro concluído com sucesso.", "sucesso");
+    alert("Cadastro feito com sucesso!");
 });
 
 function limparCamposEndereco() {
